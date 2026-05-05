@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeRadar — AI Candidate Screening</title>
+    <meta name="description" content="Intelligent recruitment system powered by Gemini AI">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+                </div>
+                <h1>ResumeRadar</h1>
+            </div>
+            <div class="header-badge"><span class="pulse-dot"></span>Live</div>
+        </div>
+    </header>
+    <main class="main-content">
+        <section class="card step-card" id="upload-section">
+            <div class="step-header">
+                <div class="step-number">1</div>
+                <div><h2>Upload Resumes</h2><p class="step-desc">Drop your candidate PDF resumes here</p></div>
+            </div>
+            <div class="upload-zone" id="upload-zone">
+                <div class="upload-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9,15 12,12 15,15"/></svg>
+                </div>
+                <p class="upload-text">Drop resume PDFs here</p>
+                <p class="upload-subtext">or click to select files</p>
+                <input type="file" id="file-input" multiple accept=".pdf" hidden>
+            </div>
+            <div class="file-list" id="file-list"></div>
+            <button class="btn btn-primary" id="upload-btn" disabled>Upload Resumes</button>
+            <div class="upload-status" id="upload-status"></div>
+        </section>
+        <section class="card step-card" id="jd-section">
+            <div class="step-header">
+                <div class="step-number">2</div>
+                <div><h2>Job Description</h2><p class="step-desc">Paste the job requirements to match against</p></div>
+            </div>
+            <textarea id="job-description" class="jd-textarea" placeholder="Paste the full job description here..." rows="8"></textarea>
+            <div class="analyze-controls">
+                <div class="control-group">
+                    <label for="top-k">Top Candidates</label>
+                    <input type="number" id="top-k" class="input-field" value="5" min="1" max="50">
+                </div>
+                <div class="control-group">
+                    <label for="threshold">Min Score</label>
+                    <input type="number" id="threshold" class="input-field" placeholder="e.g. 5.0" min="0" max="10" step="0.5">
+                </div>
+                <button class="btn btn-accent" id="analyze-btn" disabled>Run Screening</button>
+            </div>
+        </section>
+        <section class="card loading-card" id="loading-section" style="display:none;">
+            <div class="loading-content">
+                <div class="loading-spinner"><div class="spinner-ring"></div><div class="spinner-ring"></div><div class="spinner-ring"></div></div>
+                <h2>Analyzing Resumes...</h2>
+                <p id="loading-text">Embedding documents and computing scores</p>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+            </div>
+        </section>
+        <section class="card results-card" id="results-section" style="display:none;">
+            <div class="step-header">
+                <div class="step-number success">&#10003;</div>
+                <div><h2>Screening Results</h2><p class="step-desc" id="results-summary"></p></div>
+            </div>
+            <div class="spotlight" id="spotlight-section" style="display:none;">
+                <div class="spotlight-header">
+                    <span class="spotlight-badge">&#127942; #1 Candidate</span>
+                    <h3 id="spotlight-name"></h3>
+                    <div class="spotlight-score" id="spotlight-score">0</div>
+                </div>
+                <p class="spotlight-explanation" id="spotlight-explanation"></p>
+            </div>
+            <div class="candidates-grid" id="candidates-grid"></div>
+        </section>
+    </main>
+    <footer class="footer"><p>ResumeRadar v1.0 &middot; Gemini + FAISS</p></footer>
+    <script src="/static/script.js"></script>
+</body>
+</html>

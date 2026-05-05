@@ -1,0 +1,74 @@
+{
+  "job_description_preview": "Senior Python Backend Developer\n\nCompany: TechCorp Global\nLocation: Remote / San Francisco, CA...",
+  "total_resumes_processed": 3,
+  "candidates_evaluated": 3,
+  "threshold_applied": null,
+  "top_candidate_explanation": "Alex Chen ranked #1 due to their 7 years of Python experience with FastAPI and Django, combined with hands-on ML deployment work at a SaaS company serving millions of users. Their open-source contributions to a FAISS-based search library and experience with Kubernetes at scale directly align with the role requirements.",
+  "candidates": [
+    {
+      "rank": 1,
+      "filename": "alex_chen_resume.pdf",
+      "name": "Alex Chen",
+      "similarity_score": 0.8923,
+      "skills_score": 9.0,
+      "experience_score": 8.5,
+      "projects_score": 8.0,
+      "weighted_score": 8.55,
+      "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "Docker", "Kubernetes", "AWS", "Redis", "FAISS"],
+      "strengths": [
+        "7 years of Python backend experience at SaaS companies",
+        "Direct experience deploying ML models to production",
+        "Open-source contributor with FAISS experience"
+      ],
+      "weaknesses": [
+        "No explicit mention of RabbitMQ/Kafka experience"
+      ],
+      "skill_gaps": ["RabbitMQ", "Kafka", "GraphQL"],
+      "final_summary": "Excellent fit for the role. Strong Python backend skills with ML deployment experience and cloud infrastructure knowledge. Minor gap in message queue technologies."
+    },
+    {
+      "rank": 2,
+      "filename": "maria_santos_resume.pdf",
+      "name": "Maria Santos",
+      "similarity_score": 0.8456,
+      "skills_score": 7.5,
+      "experience_score": 8.0,
+      "projects_score": 7.0,
+      "weighted_score": 7.50,
+      "skills": ["Python", "Django", "Flask", "PostgreSQL", "Docker", "AWS", "CI/CD"],
+      "strengths": [
+        "6 years of backend development experience",
+        "Strong CI/CD and DevOps knowledge",
+        "Led a team of 4 developers"
+      ],
+      "weaknesses": [
+        "Limited ML/AI experience",
+        "No FastAPI experience (uses Django/Flask)"
+      ],
+      "skill_gaps": ["FastAPI", "Kubernetes", "ML deployment", "Vector databases"],
+      "final_summary": "Good backend developer with solid fundamentals. Would need to ramp up on FastAPI and ML-related technologies."
+    },
+    {
+      "rank": 3,
+      "filename": "james_wilson_resume.pdf",
+      "name": "James Wilson",
+      "similarity_score": 0.7234,
+      "skills_score": 5.5,
+      "experience_score": 6.0,
+      "projects_score": 5.0,
+      "weighted_score": 5.50,
+      "skills": ["Python", "Flask", "MySQL", "Git", "Linux"],
+      "strengths": [
+        "3 years of Python development",
+        "Solid understanding of REST APIs"
+      ],
+      "weaknesses": [
+        "Junior-level experience for a senior role",
+        "No cloud platform experience",
+        "No ML/AI exposure"
+      ],
+      "skill_gaps": ["FastAPI", "Docker", "Kubernetes", "AWS/GCP", "PostgreSQL", "Redis", "ML concepts"],
+      "final_summary": "Does not meet the seniority requirements. Lacks cloud, containerization, and ML experience expected for this role."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Senior Python Backend Developer
+
+Company: TechCorp Global
+Location: Remote / San Francisco, CA
+Employment Type: Full-Time
+
+About the Role:
+We are looking for a Senior Python Backend Developer to join our engineering team. You will design, build, and maintain scalable backend services that power our AI-driven SaaS platform serving 2M+ users.
+
+Responsibilities:
+- Design and implement RESTful APIs using FastAPI or Django REST Framework
+- Build and optimize data pipelines for ML model serving
+- Write clean, testable, well-documented Python code
+- Collaborate with ML engineers to deploy models into production
+- Implement CI/CD pipelines and maintain cloud infrastructure (AWS/GCP)
+- Participate in code reviews and mentor junior developers
+- Optimize database queries and caching strategies (PostgreSQL, Redis)
+- Monitor system health and implement alerting/logging
+
+Requirements:
+- 5+ years of professional Python development experience
+- Strong experience with FastAPI, Flask, or Django
+- Proficiency in SQL databases (PostgreSQL preferred) and ORMs
+- Experience with Docker, Kubernetes, and cloud platforms (AWS/GCP)
+- Familiarity with ML/AI concepts and model deployment
+- Knowledge of message queues (RabbitMQ, Kafka) and async processing
+- Experience with Git, CI/CD tools (GitHub Actions, Jenkins)
+- Strong understanding of software design patterns and clean architecture
+- Excellent problem-solving and communication skills
+
+Nice to Have:
+- Experience with LLM/GenAI integrations
+- Knowledge of vector databases (FAISS, Pinecone, Weaviate)
+- Contributions to open-source projects
+- Experience with microservices architecture at scale
+- Familiarity with GraphQL
+
+Benefits:
+- Competitive salary ($150k - $200k)
+- Stock options
+- Flexible remote work
+- Health, dental, and vision insurance
+- Annual learning budget ($3,000)
+- 25 days PTO
